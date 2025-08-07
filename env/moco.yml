@@ -1,0 +1,26 @@
+name: moco
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - pip
+  - ipykernel
+  - numpy
+  - matplotlib
+  - notebook
+  - scikit-image
+  - scipy
+  - tqdm
+  - cmake
+  - ninja
+  - pkg-config
+  - git
+  - pip:
+      # PyTorch with CUDA 12.6
+      - torch==2.6.0+cu126
+      - torchvision
+      - torchaudio
+      - --extra-index-url https://download.pytorch.org/whl/cu126
+      - sigpy
+

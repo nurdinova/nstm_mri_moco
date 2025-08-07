@@ -1,0 +1,26 @@
+experiment_name: "sims_brain_recon"
+device: "cuda:0"
+# export CUDA_VISIBLE_DEVICES=1
+
+data:
+  data_dir: "./data/sims_brain/"
+  n_views_frame: 25
+  nt: 20
+  nt_batch: null
+
+training:
+  n_iter: 1001
+  batch_size: null
+  lr_img_model: 1.0e-2
+  lr_motion_model: 1.0e-2
+  betas: [0.9, 0.99]
+  weight_decay: 1.0e-6
+
+regularization:
+  lamda_motion: 1.0e-1
+  lamda_img_lr: 1.0e-7
+  lamda_img_s: 1.0e-2
+
+saving:
+  do_save: true
+  result_directory: "./saved_results/sims_brain_recon/"
